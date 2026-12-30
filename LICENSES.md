@@ -1,6 +1,3 @@
-# Üçüncü taraf bileşenler
-
-Aşağıdakiler dışındaki her şey `LICENSE` dosyasındaki "Tüm hakları saklıdır" koşuluna tabidir.
 
 | Bileşen | Kaynak | Lisans |
 | --- | --- | --- |
